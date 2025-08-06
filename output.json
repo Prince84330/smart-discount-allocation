@@ -1,0 +1,14 @@
+{
+  "allocations": [
+    {
+      "id": "A1",
+      "assignedDiscount": 9000,
+      "justification": "high performance and long-term contribution and strong target achievements and managing many clients"
+    },
+    {
+      "id": "A2",
+      "assignedDiscount": 1000,
+      "justification": "balanced performance across metrics"
+    }
+  ]
+}

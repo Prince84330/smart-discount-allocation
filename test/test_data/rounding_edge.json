@@ -1,0 +1,26 @@
+{
+  "siteKitty": 100,
+  "salesAgents": [
+    {
+      "id": "A1",
+      "performanceScore": 90,
+      "seniorityMonths": 10,
+      "targetAchievedPercent": 90,
+      "activeClients": 10
+    },
+    {
+      "id": "A2",
+      "performanceScore": 89,
+      "seniorityMonths": 9,
+      "targetAchievedPercent": 89,
+      "activeClients": 9
+    },
+    {
+      "id": "A3",
+      "performanceScore": 88,
+      "seniorityMonths": 8,
+      "targetAchievedPercent": 88,
+      "activeClients": 8
+    }
+  ]
+}
